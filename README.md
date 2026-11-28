@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Banking and Finance Management System API
 
 ITEC 116 Final Project: Systems Integration Backend Prototype
@@ -257,3 +258,6 @@ git push -u origin main
 ```
 
 `.env` and `node_modules` are already in `.gitignore`.
+=======
+# Banking-and-Finance
+>>>>>>> 116e2e17c79ddc927e9457c6d3d9fda47b8d4712
